@@ -1,6 +1,6 @@
 # dokku mariadb [![Build Status](https://img.shields.io/github/actions/workflow/status/dokku/dokku-mariadb/ci.yml?branch=master&style=flat-square "Build Status")](https://github.com/dokku/dokku-mariadb/actions/workflows/ci.yml?query=branch%3Amaster) [![IRC Network](https://img.shields.io/badge/irc-libera-blue.svg?style=flat-square "IRC Libera")](https://webchat.libera.chat/?channels=dokku)
 
-Official mariadb plugin for dokku. Currently defaults to installing [mariadb 13.0.2](https://hub.docker.com/_/mariadb/).
+Official mariadb plugin for dokku. Currently defaults to installing [mariadb 13.1.2](https://hub.docker.com/_/mariadb/).
 
 ## Requirements
 
@@ -113,7 +113,7 @@ dokku mariadb:create lollipop
 You can also specify the image and image version to use for the service. It *must* be compatible with the mariadb image.
 
 ```shell
-dokku mariadb:create lollipop --image "mariadb" --image-version "13.0.2"
+dokku mariadb:create lollipop --image "mariadb" --image-version "13.1.2"
 ```
 
 An image other than mariadb has no version to fall back on, because the version this plugin pins belongs to mariadb, so name one alongside it.
